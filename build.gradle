@@ -1,0 +1,11 @@
+// c2x-X7 fixture: minimal Gradle project so that CodeQL (GitHub Code Quality) uses its Java autobuild.
+plugins {
+    id 'java'
+}
+
+group = 'org.example.c2x7'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
