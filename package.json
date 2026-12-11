@@ -5,7 +5,8 @@
   "description": "c2x-X7 lane fixture for GitHub Code Quality (own org, own repo).",
   "main": "src/app.js",
   "scripts": {
-    "start": "node src/app.js"
+    "start": "node src/app.js",
+    "build": "node tools/build.js"
   },
   "license": "MIT"
 }
