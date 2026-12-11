@@ -1,0 +1,11 @@
+{
+  "name": "c2x-x7-cqlab",
+  "version": "1.0.0",
+  "private": true,
+  "description": "c2x-X7 lane fixture for GitHub Code Quality (own org, own repo).",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js"
+  },
+  "license": "MIT"
+}
